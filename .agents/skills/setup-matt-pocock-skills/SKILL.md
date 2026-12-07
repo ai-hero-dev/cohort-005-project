@@ -34,7 +34,7 @@ Lead with the recommended answer so the user can accept it in a word. These skil
 - **Local markdown** — issues live as files under `.scratch/<feature>/` in this repo (good for solo projects or repos without a remote)
 - **Other** (Jira, Linear, etc.) — ask the user to describe the workflow in one paragraph; the skill will record it as freeform prose
 
-The GitHub and GitLab templates carry a "PRs as a request surface" flag, defaulted **off** — leave it off and don't raise it; a user who wants external PRs in the triage queue can flip the flag in the file later.
+The GitHub and GitLab templates carry a "PRs as a request surface" flag, defaulted **off** — leave it off; a user who wants external PRs in the triage queue can flip the flag in the file later.
 
 ### 3. Confirm and edit
 
