@@ -50,6 +50,8 @@ Show the user a draft of both the `## Agent skills` block and the contents of `d
 
 Always edit the file that's already there rather than creating its counterpart.
 
+If the chosen file is a symlink, edit the file it points to.
+
 If an `## Agent skills` block already exists in the chosen file, update its contents in-place rather than appending a duplicate. Don't overwrite user edits to the surrounding sections.
 
 The block:
